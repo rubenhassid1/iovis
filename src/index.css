@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --color-purple-brand: #6B3FA0;
+  --color-purple-light: #8B5CF6;
+  --color-purple-glow: #9D6AE8;
+  --color-purple-dark: #4A2370;
+  --color-purple-subtle: #2D1F3D;
+  --color-surface-primary: #0D0B11;
+  --color-surface-card: #1A1720;
+  --color-surface-elevated: #231F2B;
+  --color-surface-input: #2A2533;
+  --color-surface-sidebar: #13111A;
+  --color-text-primary: #F5F3F7;
+  --color-text-secondary: #9B95A5;
+  --color-text-muted: #6B6375;
+  --color-accent-green: #22C55E;
+  --color-accent-gold: #F59E0B;
+  --color-accent-red: #EF4444;
+  --color-accent-blue: #3B82F6;
+  --color-border: #ffffff0a;
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body: 'DM Sans', system-ui, sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-family: var(--font-body);
+  background: var(--color-surface-primary);
+  color: var(--color-text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  min-height: 100dvh;
+  overflow-x: hidden;
+}
+
+#root {
+  width: 100%;
+  min-height: 100dvh;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ffffff15;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ffffff25;
+}
+
+input, button, textarea, select {
+  font-family: inherit;
+}
